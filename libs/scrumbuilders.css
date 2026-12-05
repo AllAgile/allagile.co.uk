@@ -1,30 +1,10 @@
-@import url(https://fonts.googleapis.com/css?family=Lato);
-body{
-  background-color:white;
-  overflow:hidden;
-}
-.postittopbar{
-  z-index:1;
-  position:absolute;
-  width:200px;
-  height:40px;
-  color:white;
-  font-weight: bold;
-}
-.postitbody{
-  margin-top:40px;
-  position:absolute;
-  width:200px;
-  height:100px;
-
-}
-.postittext{
-  position:absolute;
-  border-color:black;
-  width:180px;
-  height:140px;
-  position:absolute;
-  margin:10px;
-  font-family: 'Lato', sans-serif;
-  overflow:hide;
-}
+/* Scrum Builders team board */
+body { margin: 0; background: #fff; font-family: Lato, "Segoe UI", Arial, sans-serif; overflow: hidden; }
+.board-title { font-size: 1.25rem; margin: 1rem 1.5rem 0; color: #1b2a41; }
+.board-title a { font-size: .9rem; font-weight: normal; margin-left: 1rem; color: #0056b3; }
+.board-help { margin: .25rem 1.5rem; color: #5a6270; }
+.postIt { position: absolute; width: 200px; height: 140px; touch-action: none; box-shadow: 0 4px 10px rgba(0,0,0,.15); }
+.postittopbar { height: 40px; color: #fff; font-weight: bold; cursor: grab; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.postittopbar:active { cursor: grabbing; }
+.postitbody { height: 100px; }
+.postittext { padding: 10px; }

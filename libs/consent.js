@@ -36,9 +36,35 @@
     })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
   }
 
+  // Remove Google Analytics and Hotjar cookies, including ones set on the parent domain.
+  function clearTrackingCookies() {
+    var host = location.hostname;
+    var domains = ['', host, '.' + host.replace(/^www\./, '')];
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (!/^(_ga|_gid|_gat|_hj)/.test(name)) return;
+      domains.forEach(function (d) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
   if (consentGiven()) loadTracking();
+  else if (/(?:^|;\s*)cookiebar=CookieDisallowed/.test(document.cookie)) clearTrackingCookies();
 
   document.addEventListener('cookiebarConsent', function (e) {
-    if (e.detail && e.detail.consent === 'CookieAllowed') loadTracking();
+    if (!e.detail) return;
+    if (e.detail.consent === 'CookieAllowed') loadTracking();
+    if (e.detail.consent === 'CookieDisallowed') clearTrackingCookies();
+  });
+
+  // "Cookie settings" link in the footer: forget the choice and show the cookie bar again.
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('[data-cookie-settings]');
+    if (!el) return;
+    e.preventDefault();
+    document.cookie = 'cookiebar=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+    clearTrackingCookies();
+    location.reload();
   });
 })();

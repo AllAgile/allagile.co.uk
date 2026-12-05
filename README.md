@@ -1,60 +1,37 @@
-# [Start Bootstrap - Full Width Pics](https://startbootstrap.com/template-overviews/full-width-pics/)
+# allagile.co.uk
 
-[Full Width Pics](http://startbootstrap.com/template-overviews/full-width-pics/) is an HTML starter template for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). This template features numerous full width background image content sections.
+The website of All Agile Limited. It is plain HTML with no build step, hosted on GitHub Pages: anything merged to `master` goes live at https://allagile.co.uk within a minute or two.
 
-## Preview
+## Editing a page
 
-[![Full Width Pics Preview](https://startbootstrap.com/assets/img/templates/full-width-pics.jpg)](https://blackrockdigital.github.io/startbootstrap-full-width-pics/)
+Each page is an `index.html` in its own folder, so `/services/coaching/` is `services/coaching/index.html`. Open the file on GitHub, click the pencil icon, change the text between the tags, and commit.
 
-**[View Live Preview](https://blackrockdigital.github.io/startbootstrap-full-width-pics/)**
+| Page | File |
+| --- | --- |
+| Home | `index.html` |
+| Services overview | `services/index.html` |
+| Governed AI, Coaching, Delivery leadership, Scrum Master | `services/<name>/index.html` |
+| Workshops and training | `workshops/index.html` |
+| Scrum Builders (and its team board) | `scrumbuilders/index.html`, `scrumbuilders/board/index.html` |
+| About | `about/index.html` |
+| Contact (form goes through Web3Forms) | `contact/index.html` |
+| Insights (hidden placeholder for blog posts) | `insights/index.html`, template in `insights/_post-template/` |
+| Policies | `policies/<name>/index.html` |
 
-## Status
+Each page starts with a `<title>` and a `<meta name="description">`; these show in search results and link previews, so update them if a page's subject changes.
 
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/BlackrockDigital/startbootstrap-full-width-pics/master/LICENSE)
-[![npm version](https://img.shields.io/npm/v/startbootstrap-full-width-pics.svg)](https://www.npmjs.com/package/startbootstrap-full-width-pics)
-[![Build Status](https://travis-ci.org/BlackrockDigital/startbootstrap-full-width-pics.svg?branch=master)](https://travis-ci.org/BlackrockDigital/startbootstrap-full-width-pics)
-[![dependencies Status](https://david-dm.org/BlackrockDigital/startbootstrap-full-width-pics/status.svg)](https://david-dm.org/BlackrockDigital/startbootstrap-full-width-pics)
-[![devDependencies Status](https://david-dm.org/BlackrockDigital/startbootstrap-full-width-pics/dev-status.svg)](https://david-dm.org/BlackrockDigital/startbootstrap-full-width-pics?type=dev)
+## Shared parts
 
-## Download and Installation
+The menu and footer are copied into every page, between the comments `Header and menu` and `Footer`. If you change one, change it in every page (GitHub's search for the text you are replacing finds them all).
 
-To begin using this template, choose one of the following options to get started:
-* [Download the latest release on Start Bootstrap](https://startbootstrap.com/template-overviews/full-width-pics/)
-* Install via npm: `npm i startbootstrap-full-width-pics`
-* Clone the repo: `git clone https://github.com/BlackrockDigital/startbootstrap-full-width-pics.git`
-* [Fork, Clone, or Download on GitHub](https://github.com/BlackrockDigital/startbootstrap-full-width-pics)
+- `libs/site.css`: colours, fonts and layout
+- `libs/site.js`: mobile menu behaviour
+- `libs/consent.js`: Google Analytics and Hotjar, loaded only after a visitor clicks "Allow cookies"; also runs the footer "Cookie settings" link
 
-## Usage
+## Client logos
 
-### Basic Usage
+The footer has a hidden "Worked with" row. The comment above it explains how to add approved logos to `img/clients/` and switch it on.
 
-After downloading, simply edit the HTML and CSS files included with the template in your favorite text editor to make changes. These are the only files you need to worry about, you can ignore everything else! To preview the changes you make to the code, you can open the `index.html` file in your web browser.
+## Adding a page
 
-### Advanced Usage
-
-After installation, run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `gulpfile.js` to see which tasks are included with the dev environment.
-
-You must have npm and Gulp installed globally on your machine in order to use these features.
-
-## Bugs and Issues
-
-Have a bug or an issue with this template? [Open a new issue](https://github.com/BlackrockDigital/startbootstrap-full-width-pics/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](http://startbootstrap.com/template-overviews/full-width-pics/).
-
-## About
-
-Start Bootstrap is an open source library of free Bootstrap templates and themes. All of the free templates and themes on Start Bootstrap are released under the MIT license, which means you can use them for any purpose, even for commercial projects.
-
-* https://startbootstrap.com
-* https://twitter.com/SBootstrap
-
-Start Bootstrap was created by and is maintained by **[David Miller](http://davidmiller.io/)**, Owner of [Blackrock Digital](http://blackrockdigital.io/).
-
-* http://davidmiller.io
-* https://twitter.com/davidmillerskt
-* https://github.com/davidtmiller
-
-Start Bootstrap is based on the [Bootstrap](http://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2019 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-full-width-pics/blob/gh-pages/LICENSE) license.
+Copy an existing page's folder, edit its title, description, canonical URL and content, and add the new address to `sitemap.xml`.

@@ -1,0 +1,97 @@
+/* All Agile site styles. Loaded after Bootstrap 4.5.3 on every page. */
+:root {
+  --navy: #1b2a41;
+  --navy-2: #24385a;
+  --accent: #0b6e4f;      /* green, 6.4:1 on white */
+  --accent-dark: #08533b;
+  --ink: #212529;
+  --muted: #5a6270;
+  --soft: #f4f6f9;
+}
+
+body { padding-top: 90px; color: var(--ink); font-size: 1.0625rem; line-height: 1.65; }
+h1, h2, h3, h4, h5 { color: var(--navy); line-height: 1.25; }
+
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 2000; background: #fff; padding: .5rem 1rem; }
+.skip-link:focus { left: 1rem; top: .5rem; }
+
+/* Header */
+.site-nav { background: #fff; min-height: 90px; border-bottom: 1px solid #e3e7ee; }
+.site-nav .navbar-brand { padding: 4px 0; }
+.brand-logo { height: 72px; width: auto; }
+.site-nav .nav-link { color: var(--navy) !important; font-weight: 500; }
+.site-nav .nav-item.active .nav-link,
+.site-nav .nav-link:hover { color: var(--accent) !important; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Buttons */
+.btn-accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-accent:hover, .btn-accent:focus { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+
+/* Links in content: darker blue plus underline so they stand out from body text */
+main a:not(.btn):not(.offer-card) { color: #0056b3; text-decoration: underline; }
+main a:not(.btn):not(.offer-card):hover { color: #004085; }
+
+/* Hero and page headings */
+.hero, .page-head { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; }
+.hero { padding: 5rem 0 4.5rem; }
+.page-head { padding: 3.5rem 0 3rem; }
+.hero h1, .page-head h1 { color: #fff; }
+.hero h1 { font-size: 2.4rem; font-weight: 700; max-width: 22ch; }
+.page-head h1 { font-size: 2.2rem; font-weight: 700; }
+.hero .lead, .page-head .lead { color: rgba(255,255,255,.9); max-width: 62ch; }
+.hero-actions .btn { margin: .5rem .75rem 0 0; }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 600; color: #b9c7dd; margin-bottom: .5rem; }
+.page-head .eyebrow a, main .page-head .eyebrow a:not(.btn) { color: #b9c7dd; text-decoration: none; }
+@media (min-width: 992px) { .hero h1 { font-size: 3rem; } }
+
+/* Sections */
+.section { padding: 4rem 0; }
+.section-alt { background: var(--soft); }
+.section-title { font-size: 1.75rem; font-weight: 700; margin-bottom: 1.75rem; }
+.narrow { max-width: 760px; }
+
+/* Offer cards */
+.offer-card { display: flex; flex-direction: column; height: 100%; padding: 1.5rem; background: #fff; border: 1px solid #dde3ec; border-top: 4px solid var(--accent); border-radius: .5rem; color: var(--ink); text-decoration: none; transition: box-shadow .15s, transform .15s; }
+.offer-card:hover, .offer-card:focus { color: var(--ink); text-decoration: none; box-shadow: 0 8px 24px rgba(27,42,65,.12); transform: translateY(-2px); }
+.offer-card p { flex-grow: 1; color: var(--muted); }
+.offer-more { color: #0056b3; font-weight: 600; }
+
+.info-card { height: 100%; padding: 1.5rem; background: var(--soft); border-radius: .5rem; }
+.service-row { padding: 1.5rem 0; border-bottom: 1px solid #e3e7ee; }
+.service-row:first-child { padding-top: 0; }
+
+/* Lists */
+.proof-list, .tick-list, .example-list { list-style: none; padding-left: 0; }
+.proof-list li, .tick-list li { position: relative; padding-left: 1.75rem; margin-bottom: .75rem; }
+.proof-list li::before, .tick-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+.example-list li { border-left: 3px solid #c9d3e2; padding: .25rem 0 .25rem 1rem; margin-bottom: 1rem; }
+.credentials { margin: 1.5rem 0 0; font-weight: 600; color: var(--navy); }
+
+/* Call to action */
+.cta-band { background: var(--soft); padding: 3.5rem 0; border-top: 1px solid #e3e7ee; }
+
+/* Insights */
+.post-date { color: var(--muted); font-size: .9rem; }
+.post-card { padding: 1.25rem 0; border-bottom: 1px solid #e3e7ee; }
+
+/* "Worked with" logo strip (hidden until logos are approved) */
+.logo-strip { padding: 2.5rem 0; background: #fff; border-top: 1px solid #e3e7ee; }
+.logo-strip-title { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); text-align: center; margin-bottom: 1.5rem; }
+.logo-list { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem 3rem; list-style: none; padding: 0; margin: 0; }
+.logo-list img { max-height: 48px; max-width: 140px; width: auto; height: auto; filter: grayscale(100%); opacity: .7; transition: filter .2s, opacity .2s; }
+.logo-list img:hover { filter: none; opacity: 1; }
+
+/* Footer */
+.site-footer { background: var(--navy); color: rgba(255,255,255,.8); padding: 3rem 0 1.5rem; font-size: .95rem; }
+.site-footer a, .site-footer .link-button { color: rgba(255,255,255,.85); }
+.site-footer a:hover, .site-footer .link-button:hover { color: #fff; }
+.footer-logo { display: inline-block; background: #fff; border-radius: .5rem; padding: .5rem .75rem; margin-bottom: 1rem; }
+.footer-logo img { width: 200px; height: auto; }
+.footer-heading { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: #fff; margin-bottom: .75rem; }
+.site-footer li { margin-bottom: .35rem; }
+.link-button { background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; font: inherit; }
+.footer-legal { border-top: 1px solid rgba(255,255,255,.15); padding-top: 1.25rem; margin: 1rem 0 0; font-size: .85rem; }
+
+/* Policy pages (long legal text) */
+.policy h1 { font-size: 2rem; margin-bottom: 1.5rem; }
+.policy h2 { font-size: 1.35rem; margin-top: 2rem; }
