@@ -12,7 +12,7 @@ Each page is an `index.html` in its own folder, so `/services/coaching/` is `ser
 | Services overview | `services/index.html` |
 | Governed AI, Coaching, Delivery leadership, Scrum Master | `services/<name>/index.html` |
 | Workshops and training | `workshops/index.html` |
-| Scrum Builders (and its team board) | `scrumbuilders/index.html`, `scrumbuilders/board/index.html` |
+| Scrum Builders | `scrumbuilders/index.html` |
 | About | `about/index.html` |
 | Contact (form goes through Web3Forms) | `contact/index.html` |
 | Insights (hidden placeholder for blog posts) | `insights/index.html`, template in `insights/_post-template/` |
