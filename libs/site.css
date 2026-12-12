@@ -113,3 +113,17 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
 .stat-link:hover .stat-label, .stat-link:focus .stat-label { text-decoration: underline; }
 .hero-link { color: #fff; text-decoration: underline; }
 .story + .story { border-top: 1px solid rgba(0,0,0,.1); }
+
+/* Governed AI: how-it-works picture */
+.flow { margin: 1.25rem 0 0; }
+.flow-steps { list-style: none; counter-reset: flow; padding: 0; margin: 0; display: grid; gap: 1.75rem .75rem; grid-template-columns: repeat(5, 1fr); }
+.flow-steps > li { counter-increment: flow; position: relative; background: var(--soft); border: 2px solid var(--navy); border-radius: .5rem; padding: 1.5rem .6rem .75rem; font-size: .8125rem; line-height: 1.4; }
+.flow-steps > li::before { content: counter(flow); position: absolute; top: -.9rem; left: .75rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.flow-steps > li:not(:last-child)::after { content: "\2192"; position: absolute; right: -.75rem; top: 50%; transform: translate(50%, -50%); color: var(--accent); font-weight: 700; }
+.flow-steps strong { display: block; color: var(--navy); margin-bottom: .4rem; }
+.flow-steps span { display: block; }
+.flow-pair span { background: #fff; border: 1px solid var(--navy); border-radius: .25rem; padding: .2rem .4rem; margin-bottom: .35rem; }
+@media (max-width: 991px) {
+  .flow-steps { grid-template-columns: 1fr; }
+  .flow-steps > li:not(:last-child)::after { content: "\2193"; right: 50%; top: auto; bottom: -1.45rem; transform: translateX(50%); }
+}
