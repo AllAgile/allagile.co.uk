@@ -102,3 +102,8 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
 .stat-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem 2rem; }
 .stat-num { display: block; font-size: 2.25rem; font-weight: 700; color: var(--accent); line-height: 1.1; }
 .stat-label { display: block; color: var(--muted); font-size: .95rem; margin-top: .35rem; }
+
+/* John's photo and introduction (home page and About) */
+.who-row { display: flex; align-items: flex-start; gap: 1.5rem; }
+.john-photo { border-radius: 50%; flex: 0 0 auto; max-width: 200px; height: auto; }
+@media (max-width: 575px) { .who-row { flex-direction: column; align-items: center; } .who-row .john-photo { width: 140px; } }
