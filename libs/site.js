@@ -14,3 +14,25 @@
   window.addEventListener('resize', sync);
   sync();
 })();
+
+/* Insights: filter posts by topic. Without JavaScript every post simply shows. */
+(function () {
+  var bar = document.querySelector('.topic-filter');
+  if (!bar) return;
+  var cards = document.querySelectorAll('.post-card[data-topic]');
+  var buttons = bar.querySelectorAll('[data-topic-filter]');
+  bar.hidden = false;
+  bar.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-topic-filter]');
+    if (!btn) return;
+    var topic = btn.getAttribute('data-topic-filter');
+    buttons.forEach(function (b) {
+      var on = b === btn;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    cards.forEach(function (c) {
+      c.hidden = topic !== 'all' && c.getAttribute('data-topic') !== topic;
+    });
+  });
+})();
