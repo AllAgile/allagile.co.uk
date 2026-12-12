@@ -127,3 +127,12 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
   .flow-steps { grid-template-columns: 1fr; }
   .flow-steps > li:not(:last-child)::after { content: "\2193"; right: 50%; top: auto; bottom: -1.45rem; transform: translateX(50%); }
 }
+
+/* Cookie bar in the site colours. Both buttons carry equal weight. Behaviour is unchanged. */
+#cookie-bar { background: var(--navy) !important; color: #fff !important; padding: .75rem 1rem !important; line-height: 1.5 !important; font-size: .95rem !important; box-shadow: 0 -2px 12px rgba(0,0,0,.2); }
+#cookie-bar p { color: #fff !important; margin: 0 !important; }
+#cookie-bar a { color: #fff !important; text-decoration: underline !important; }
+#cookie-bar-button, #cookie-bar-button-no { display: inline-block !important; min-width: 8.5rem; text-align: center; margin: .5rem .25rem 0 !important; padding: .4rem 1rem !important; border-radius: .25rem !important; background: #fff !important; color: var(--navy) !important; border: 2px solid #fff !important; font-weight: 600 !important; text-decoration: none !important; text-shadow: none !important; }
+#cookie-bar-button:hover, #cookie-bar-button-no:hover, #cookie-bar-button:focus, #cookie-bar-button-no:focus { background: var(--soft) !important; outline: 2px solid var(--accent); outline-offset: 2px; }
+/* Service card icons */
+.offer-icon { width: 2.25rem; height: 2.25rem; margin-bottom: .75rem; color: var(--accent); }
