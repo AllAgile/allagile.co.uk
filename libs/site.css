@@ -114,6 +114,12 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
 .stat-link:hover .stat-label, .stat-link:focus .stat-label { text-decoration: underline; }
 main a.hero-link:not(.btn), main a.hero-link:not(.btn):hover { color: #fff; text-decoration: underline; }
 .story + .story { border-top: 1px solid rgba(0,0,0,.1); }
+.stories-wide { max-width: 980px; }
+.story-pic { margin-top: 3rem; }
+.story-pic img, .story-pic .story-tile { display: block; width: 100%; height: 220px; object-fit: cover; border-radius: .5rem; }
+.story-pic .story-tile { display: flex; font-size: 1.6rem; text-align: center; }
+@media (min-width: 992px) { .story-pic { margin-top: 3.25rem; } }
+@media (max-width: 991px) { .story-pic + div > h2.mt-5 { margin-top: 1.25rem !important; } }
 
 /* Governed AI: how-it-works picture */
 .flow { margin: 1.25rem 0 0; }
