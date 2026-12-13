@@ -197,6 +197,10 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
   #cookie-bar a#cookie-bar-button { order: 2; }
   #cookie-bar a#cookie-bar-button-no { order: 3; }
   #cookie-bar a#cookie-bar-button, #cookie-bar a#cookie-bar-button-no { flex: 0 0 auto; min-width: 0 !important; min-height: 44px; display: inline-flex !important; align-items: center; justify-content: center; margin: 0 !important; padding: 0 .4rem !important; font-size: .8125rem !important; white-space: nowrap; }
+  #cookie-bar p a#cookie-bar-main-privacy-link { padding: 0 !important; }
+  .topic-btn { min-height: 44px; }
+  .hero { padding: 1.75rem 0 2.5rem; }
+  .ws-figure img.ws-contain { height: auto; }
   /* Footer: shorter, with links that are easy to tap */
   .site-footer { padding-top: 1.5rem; }
   .site-footer .row { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "logo logo" "svc aa" "legal aa"; }
