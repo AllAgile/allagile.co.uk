@@ -163,3 +163,52 @@ main a.hero-link:not(.btn), main a.hero-link:not(.btn):hover { color: #fff; text
 @media (max-width: 575px) { .jump-links { columns: 1; } }
 .quote-block { border-left: 4px solid var(--accent); padding-left: 1rem; margin: 1.5rem 0; }
 @media (min-width: 1200px) { .flow { width: 1080px; margin-left: calc(50% - 540px); } }
+
+/* Card 115: look and phone fixes */
+main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: none; color: inherit; }
+.hero-facts { margin: .5rem 0 0; color: rgba(255,255,255,.9); font-size: .95rem; }
+.facts-line { color: var(--muted); font-size: .95rem; }
+.facts-list dt { color: var(--navy); float: left; clear: left; width: 4.5rem; }
+.facts-list dd { margin: 0 0 .75rem 4.5rem; }
+.story-result { border-left: 3px solid #c9d3e2; padding: .25rem 0 .25rem 1rem; }
+.post-body h2, .post-body h2.h3 { font-size: 1.5rem; }
+.form-control { border-color: #6c757d; }
+.ws-figure { margin: 0; }
+.ws-figure img { width: 100%; height: 300px; object-fit: cover; }
+.ws-figure figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
+.ws-text { max-width: 760px; }
+/* Governed AI picture: larger text and arrows, boxes only as tall as their words */
+.flow-steps { align-items: start; }
+.flow-steps > li { font-size: .9rem; }
+.flow-steps > li:not(:last-child)::after { font-size: 1.5rem; }
+.flow-steps > li > span + span { margin-top: .4rem; }
+/* Cookie bar wording, shown in place of the script's own sentence */
+#cookie-bar p { font-size: 0 !important; }
+#cookie-bar p::before { content: "This site uses cookies for visitor statistics, only if you allow them. "; font-size: .95rem; }
+#cookie-bar p a#cookie-bar-main-privacy-link { font-size: .95rem !important; }
+#cookie-bar p a#cookie-bar-prompt-button { display: none !important; }
+@media (max-width: 575px) {
+  #cookie-bar { display: flex !important; align-items: center; gap: .35rem; padding: .35rem .5rem !important; text-align: left !important; }
+  #cookie-bar[style*="display: none"], #cookie-bar[style*="display:none"] { display: none !important; }
+  #cookie-bar p { flex: 1 1 auto; line-height: 1.15 !important; }
+  #cookie-bar p::before, #cookie-bar p a#cookie-bar-main-privacy-link { font-size: .7rem !important; }
+  #cookie-bar a#cookie-bar-button, #cookie-bar a#cookie-bar-button-no { flex: 0 0 auto; min-width: 0 !important; min-height: 44px; display: inline-flex !important; align-items: center; justify-content: center; margin: 0 !important; padding: 0 .5rem !important; font-size: .75rem !important; white-space: nowrap; }
+  /* Footer: shorter, with links that are easy to tap */
+  .site-footer { padding-top: 1.5rem; }
+  .site-footer .row { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "logo logo" "svc aa" "legal aa"; }
+  .site-footer .row > div { max-width: none; flex: none; width: auto; margin-bottom: .5rem !important; }
+  .site-footer .row > div:nth-child(1) { grid-area: logo; display: flex; align-items: center; gap: 1rem; }
+  .site-footer .row > div:nth-child(2) { grid-area: svc; }
+  .site-footer .row > div:nth-child(3) { grid-area: aa; }
+  .site-footer .row > div:nth-child(4) { grid-area: legal; }
+  .footer-logo { margin-bottom: 0; flex: 0 0 auto; }
+  .footer-logo img { width: 96px; }
+  .site-footer li { margin-bottom: 0; }
+  .site-footer li a, .site-footer li .link-button { display: block; padding: .55rem 0; text-align: left; overflow-wrap: anywhere; }
+  .site-footer ul { margin-bottom: 0; }
+  .footer-heading { margin-bottom: .25rem; }
+  .footer-legal { margin-top: .5rem; padding-top: .75rem; }
+  .jump-links li, .link-list li { padding: .55rem 0; }
+  .link-list { padding-left: 1.25rem; }
+  form .btn[type="submit"] { display: block; width: 100%; }
+}
