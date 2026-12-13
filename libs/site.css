@@ -72,6 +72,7 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
 
 /* Insights */
 .post-date { color: var(--muted); font-size: .9rem; }
+.post-source { color: #b9c7dd; font-size: .95rem; margin-bottom: .5rem; }
 .post-card { padding: 1.25rem 0; border-bottom: 1px solid #e3e7ee; }
 
 /* "Worked with" logo strip (hidden until logos are approved) */
