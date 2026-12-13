@@ -117,16 +117,22 @@ main a.hero-link:not(.btn), main a.hero-link:not(.btn):hover { color: #fff; text
 
 /* Governed AI: how-it-works picture */
 .flow { margin: 1.25rem 0 0; }
-.flow-steps { list-style: none; counter-reset: flow; padding: 0; margin: 0; display: grid; gap: 1.75rem .75rem; grid-template-columns: repeat(5, 1fr); }
+.flow-steps { list-style: none; counter-reset: flow; padding: 0; margin: 0; display: grid; gap: 1.75rem; grid-template-columns: 1fr; }
 .flow-steps > li { counter-increment: flow; position: relative; background: var(--soft); border: 2px solid var(--navy); border-radius: .5rem; padding: 1.5rem .6rem .75rem; font-size: .8125rem; line-height: 1.4; }
 .flow-steps > li::before { content: counter(flow); position: absolute; top: -.9rem; left: .75rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
-.flow-steps > li:not(:last-child)::after { content: "\2192"; position: absolute; right: -.75rem; top: 50%; transform: translate(50%, -50%); color: var(--accent); font-weight: 700; }
+.flow-steps > li:not(:last-child)::after { content: "\2193"; position: absolute; right: 50%; bottom: -1.75rem; transform: translateX(50%); line-height: 1.75rem; color: var(--accent); font-weight: 700; }
 .flow-steps strong { display: block; color: var(--navy); margin-bottom: .4rem; }
 .flow-steps span { display: block; }
 .flow-pair span { background: #fff; border: 1px solid var(--navy); border-radius: .25rem; padding: .2rem .4rem; margin-bottom: .35rem; }
-@media (max-width: 991px) {
-  .flow-steps { grid-template-columns: 1fr; }
-  .flow-steps > li:not(:last-child)::after { content: "\2193"; right: 50%; top: auto; bottom: -1.45rem; transform: translateX(50%); }
+/* Wider screens: each step is one row, with its name on the left and the detail on the right */
+@media (min-width: 768px) {
+  .flow-steps > li { display: grid; grid-template-columns: 11rem 1fr; column-gap: 1.25rem; align-items: start; padding: 1rem 1.25rem 1rem 3.25rem; }
+  .flow-steps > li::before { top: .85rem; left: .85rem; }
+  .flow-steps > li > strong { grid-column: 1; grid-row: 1 / span 3; margin-bottom: 0; }
+  .flow-steps > li > span { grid-column: 2; }
+  .flow-pair { display: flex !important; flex-wrap: wrap; gap: .5rem; }
+  .flow-pair span { margin-bottom: 0; }
+}
 }
 
 /* Cookie bar in the site colours. Both buttons carry equal weight. Behaviour is unchanged. */
@@ -163,7 +169,6 @@ main a.hero-link:not(.btn), main a.hero-link:not(.btn):hover { color: #fff; text
 .jump-links { list-style: none; padding-left: 0; columns: 2; column-gap: 2rem; }
 @media (max-width: 575px) { .jump-links { columns: 1; } }
 .quote-block { border-left: 4px solid var(--accent); padding-left: 1rem; margin: 1.5rem 0; }
-@media (min-width: 1200px) { .flow { width: 1080px; margin-left: calc(50% - 540px); } }
 
 /* Card 115: look and phone fixes */
 main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: none; color: inherit; }
@@ -180,9 +185,8 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
 .ws-text { max-width: 730px; margin-left: auto; margin-right: auto; }
 .ws-figure img.ws-contain { object-fit: contain; background: #f4f6f9; }
 /* Governed AI picture: larger text and arrows, boxes only as tall as their words */
-.flow-steps { align-items: start; }
 .flow-steps > li { font-size: .9rem; }
-.flow-steps > li:not(:last-child)::after { font-size: 1.5rem; }
+.flow-steps > li:not(:last-child)::after { font-size: 1.35rem; }
 .flow-steps > li > span + span { margin-top: .4rem; }
 /* Cookie bar: the sentence itself is set in libs/site.js */
 #cookie-bar p a#cookie-bar-prompt-button { display: none !important; }
