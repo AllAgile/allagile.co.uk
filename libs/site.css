@@ -12,7 +12,7 @@
 body { padding-top: 90px; color: var(--ink); font-size: 1.0625rem; line-height: 1.65; }
 h1, h2, h3, h4, h5 { color: var(--navy); line-height: 1.25; }
 
-.skip-link { position: absolute; left: -999px; top: 0; z-index: 2000; background: #fff; padding: .5rem 1rem; }
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 2000; background: #fff; color: #0056b3; padding: .5rem 1rem; }
 .skip-link:focus { left: 1rem; top: .5rem; }
 
 /* Header */
@@ -177,23 +177,22 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
 .ws-figure { margin: 0; }
 .ws-figure img { width: 100%; height: 300px; object-fit: cover; }
 .ws-figure figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
-.ws-text { max-width: 760px; }
+.ws-text { max-width: 730px; margin-left: auto; margin-right: auto; }
+.ws-figure img.ws-contain { object-fit: contain; background: #f4f6f9; }
 /* Governed AI picture: larger text and arrows, boxes only as tall as their words */
 .flow-steps { align-items: start; }
 .flow-steps > li { font-size: .9rem; }
 .flow-steps > li:not(:last-child)::after { font-size: 1.5rem; }
 .flow-steps > li > span + span { margin-top: .4rem; }
-/* Cookie bar wording, shown in place of the script's own sentence */
-#cookie-bar p { font-size: 0 !important; }
-#cookie-bar p::before { content: "This site uses cookies for visitor statistics, only if you allow them. "; font-size: .95rem; }
-#cookie-bar p a#cookie-bar-main-privacy-link { font-size: .95rem !important; }
+/* Cookie bar: the sentence itself is set in libs/site.js */
 #cookie-bar p a#cookie-bar-prompt-button { display: none !important; }
 @media (max-width: 575px) {
   #cookie-bar { display: flex !important; align-items: center; gap: .35rem; padding: .35rem .5rem !important; text-align: left !important; }
   #cookie-bar[style*="display: none"], #cookie-bar[style*="display:none"] { display: none !important; }
-  #cookie-bar p { flex: 1 1 auto; line-height: 1.15 !important; }
-  #cookie-bar p::before, #cookie-bar p a#cookie-bar-main-privacy-link { font-size: .7rem !important; }
-  #cookie-bar a#cookie-bar-button, #cookie-bar a#cookie-bar-button-no { flex: 0 0 auto; min-width: 0 !important; min-height: 44px; display: inline-flex !important; align-items: center; justify-content: center; margin: 0 !important; padding: 0 .5rem !important; font-size: .75rem !important; white-space: nowrap; }
+  #cookie-bar p { flex: 1 1 auto; order: 1; font-size: .8125rem !important; line-height: 1.2 !important; }
+  #cookie-bar a#cookie-bar-button { order: 2; }
+  #cookie-bar a#cookie-bar-button-no { order: 3; }
+  #cookie-bar a#cookie-bar-button, #cookie-bar a#cookie-bar-button-no { flex: 0 0 auto; min-width: 0 !important; min-height: 44px; display: inline-flex !important; align-items: center; justify-content: center; margin: 0 !important; padding: 0 .4rem !important; font-size: .8125rem !important; white-space: nowrap; }
   /* Footer: shorter, with links that are easy to tap */
   .site-footer { padding-top: 1.5rem; }
   .site-footer .row { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "logo logo" "svc aa" "legal aa"; }
@@ -205,11 +204,12 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
   .footer-logo { margin-bottom: 0; flex: 0 0 auto; }
   .footer-logo img { width: 96px; }
   .site-footer li { margin-bottom: 0; }
-  .site-footer li a, .site-footer li .link-button { display: block; padding: .55rem 0; text-align: left; overflow-wrap: anywhere; }
+  .site-footer li a, .site-footer li .link-button { display: block; padding: .6rem 0; text-align: left; overflow-wrap: anywhere; }
   .site-footer ul { margin-bottom: 0; }
   .footer-heading { margin-bottom: .25rem; }
   .footer-legal { margin-top: .5rem; padding-top: .75rem; }
   .jump-links li, .link-list li { padding: .55rem 0; }
   .link-list { padding-left: 1.25rem; }
-  form .btn[type="submit"] { display: block; width: 100%; }
+  form .btn[type="submit"] { display: block; width: 100%; min-height: 44px; }
+  .navbar-toggler { min-width: 44px; min-height: 44px; }
 }

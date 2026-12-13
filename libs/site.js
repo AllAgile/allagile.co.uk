@@ -36,3 +36,22 @@
     });
   });
 })();
+
+/* Cookie bar: put our own plain sentence in place of the script's default one.
+   The privacy link and both buttons are kept, so the choice works as before. */
+(function () {
+  var TEXT = 'This site uses cookies for visitor statistics, only if you allow them. ';
+  function reword() {
+    var p = document.querySelector('#cookie-bar p');
+    if (!p || p.getAttribute('data-worded')) return;
+    p.setAttribute('data-worded', '1');
+    Array.prototype.slice.call(p.childNodes).forEach(function (n) {
+      if (n.nodeType === 3) p.removeChild(n);
+    });
+    p.insertBefore(document.createTextNode(TEXT), p.firstChild);
+  }
+  reword();
+  if (window.MutationObserver) {
+    new MutationObserver(reword).observe(document.documentElement, { childList: true, subtree: true });
+  }
+})();
