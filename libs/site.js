@@ -49,6 +49,10 @@
       if (n.nodeType === 3) p.removeChild(n);
     });
     p.insertBefore(document.createTextNode(TEXT), p.firstChild);
+    var yes = document.getElementById('cookie-bar-button');
+    var no = document.getElementById('cookie-bar-button-no');
+    if (yes) yes.textContent = 'Allow';
+    if (no) no.textContent = 'Disallow';
   }
   reword();
   if (window.MutationObserver) {
