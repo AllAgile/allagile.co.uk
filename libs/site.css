@@ -163,3 +163,4 @@ main a.hero-link:not(.btn), main a.hero-link:not(.btn):hover { color: #fff; text
 @media (max-width: 575px) { .jump-links { columns: 1; } }
 .quote-block { border-left: 4px solid var(--accent); padding-left: 1rem; margin: 1.5rem 0; }
 @media (min-width: 1200px) { .flow { width: 1080px; margin-left: calc(50% - 540px); } }
+.post-source { color: #b9c7dd; font-size: .95rem; margin-bottom: .5rem; }
