@@ -40,3 +40,14 @@ Read this before you change the site. This repository is public, so nothing in i
 - Check the change at 1920, 1440, 1280 and 390 pixels wide: no sideways scroll and one h1 per page.
 - Analytics must still load only after a visitor allows cookies.
 - Check the live page after the merge.
+
+## Never again (re-check on every card)
+
+Each line is a fault that reached the live site before. Check every line against your change before you open a pull request. You may add a line with a dated note; removing one needs John.
+
+- Nothing private in code, commits, pull request text or comments: no client names, no money, tax or accountant details, no business notes, no links to Claude chats or sessions.
+- The regulated financial services client is never named, on any page, in alt text, file names, commits or pull requests. Describe it only as "a major international financial services organisation".
+- Insights keeps its agreed order: newer writing at the top, older pieces under "Earlier writing and workshop notes". Check the order after any Insights change.
+- On a phone the cookie bar stays under 70px tall, keeps its script pinned at cookie-bar@1.10.3, and analytics load only after "Allow cookies".
+- No day rate and no reply-time promise anywhere.
+- Every change must be visible to a visitor where the card says. Check the page it should appear on.
