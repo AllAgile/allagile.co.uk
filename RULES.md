@@ -60,3 +60,4 @@ Each line is a fault that reached the live site before. Check every line against
 - On a phone the cookie bar stays under 70px tall, keeps its script pinned at cookie-bar@1.10.3, and analytics load only after "Allow cookies".
 - No day rate and no reply-time promise anywhere.
 - Every change must be visible to a visitor where the card says. Check the page it should appear on.
+- RULES.md and README.md are never published. Keep them in `exclude` in `_config.yml`. (Added 20 Dec 2026.)
