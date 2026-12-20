@@ -5,7 +5,7 @@ Read this before you change the site. This repository is public, so nothing in i
 ## Voice
 
 - Write as the company: "we", "us" and "our".
-- John Albrecht appears as lead consultant on the About page only.
+- John Albrecht appears as lead consultant on the About page only, in his own section. Never "John Albrecht's company" or "led by John".
 - Signed Insights articles stay in John's first person.
 - British spelling. No em dashes. Vary the sentences. No lists of three for effect and no AI clichés.
 
@@ -19,20 +19,27 @@ Read this before you change the site. This repository is public, so nothing in i
 ## Clients
 
 - Never name a client in connection with a piece of work. Describe the work by sector and year only, for example "a major international financial services organisation".
+- Nothing that could identify the client either: no team, place, platform or regulator, and no headcount beyond "about 300". Stories may give the year and "financial services".
+- Name no person from a client.
 - This applies to pages, alt text, file names, commit messages and pull requests.
 
 ## Credentials
 
-- The coach wording is always "Certified coach (MOE), with coach training accredited by the Association for Coaching".
+- The coach wording is always "Certified coach (MOE), with coach training accredited by the Association for Coaching". Never "accredited coach".
+
+## Legal and tax wording
+
+- Any legal or tax wording on the site is labelled as not advice.
 
 ## Pictures and scripts
 
-- Use real photos from `/img` only. No stock photos, and no picture may claim to show a client.
+- Use real photos from `/img` only, on every page, and check they look good on a full desktop. No stock photos, and no picture may claim to show a client.
+- No pictures that show named people, colleagues or clients.
 - Keep the cookie bar script pinned at `cookie-bar@1.10.3`.
 
 ## Scrum Lake
 
-- Scrum Lake is co-founded with Ryan Brook and is a separate public brand with its own site.
+- Scrum Lake is co-founded with Ryan Brook and is a separate public brand with its own site. Link to it, and it links back.
 
 ## Definition of Done
 
