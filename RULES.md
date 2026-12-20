@@ -21,7 +21,7 @@ Read this before you change the site. This repository is public, so nothing in i
 - The organisations already named on the live site may stay named where they are: the "Trusted by" line on the home page and the "worked with" lists on About (agreed 12 and 13 Dec 2026). Add no new client name without John's yes on the card.
 - Never tie a named client to a story or a piece of work. Stories describe the work by sector and year only.
 - Formula 1 work is "Formula 1 companies" only: no team named.
-- The regulated financial services client is never named anywhere. Call it "a major international financial services organisation" or "a regulated organisation". Nothing that could identify it either: no team, place, platform or regulator, and no headcount beyond "about 300". Its stories may give the year and "financial services".
+- The regulated financial services client is never named anywhere. Call it "a major international financial services organisation" or "a regulated organisation". Nothing that could identify it either: no team, place, platform or regulator. The only size given is the tribe John coached there, "a tribe of about 300 people"; never give the size of the organisation itself. Its stories may give the year and "financial services".
 - Name no person from a client.
 - This applies to pages, alt text, file names, commit messages and pull requests.
 
