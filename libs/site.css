@@ -91,6 +91,17 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
 .footer-heading { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--navy); margin-bottom: .75rem; }
 .site-footer li { margin-bottom: .35rem; }
 .link-button { background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; font: inherit; }
+/* Trustpilot rating: grey stars underneath, green stars on top cut to the score (4.4 of 5 = 88%) */
+.trustpilot-badge { display: inline-flex; align-items: flex-start; gap: .6rem; min-height: 44px; margin-top: .25rem; text-decoration: none; }
+.trustpilot-badge:hover { text-decoration: none; }
+.trustpilot-badge img { flex: 0 0 24px; width: 24px; height: 24px; }
+.trustpilot-badge-body { display: block; line-height: 1.3; }
+.trustpilot-badge-top { display: block; white-space: nowrap; }
+.trustpilot-stars { position: relative; display: inline-block; font-family: Arial, "Segoe UI Symbol", sans-serif; font-size: 1.25rem; line-height: 1.2; color: #c5cad3; vertical-align: middle; }
+.trustpilot-stars-fill { position: absolute; top: 0; left: 0; width: 88%; overflow: hidden; white-space: nowrap; color: #00b67a; }
+.trustpilot-word { font-weight: 600; vertical-align: middle; }
+.trustpilot-text { display: block; font-size: .85rem; }
+.trustpilot-badge:hover .trustpilot-text, .trustpilot-badge:focus .trustpilot-text { text-decoration: underline; }
 .footer-legal { border-top: 1px solid #e3e7ee; padding-top: 1.25rem; margin: 1rem 0 0; font-size: .85rem; }
 
 /* Policy pages (long legal text) */
