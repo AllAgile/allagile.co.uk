@@ -274,3 +274,15 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
   form .btn[type="submit"] { display: block; width: 100%; min-height: 44px; }
   .navbar-toggler { min-width: 44px; min-height: 44px; }
 }
+
+/* All Agentic advert on the home page */
+.agentic-ad{position:relative;display:flex;margin-top:2.5rem;background:#1f3fd6;color:#fff;border-radius:.75rem;overflow:hidden}
+.agentic-ad-text{flex:1 1 56%;min-width:0;padding:2.5rem;display:flex;flex-direction:column;justify-content:center}
+.agentic-ad-kicker{margin-bottom:.5rem;font-weight:600}
+.agentic-ad-text h3{color:#fff;font-size:2.5rem;font-weight:700;line-height:1.15;margin-bottom:1.5rem}
+.agentic-ad .agentic-ad-button{background:#3ddc2b;color:#14151c;font-weight:700;font-size:1.125rem;padding:.8rem 1.6rem;border:2px solid #14151c;border-radius:.4rem}
+.agentic-ad .agentic-ad-button:hover,.agentic-ad .agentic-ad-button:focus{background:#fff;color:#14151c}
+.agentic-ad-pictures{flex:1 1 44%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.25rem;padding:1.75rem;background:#eff2ff}
+.agentic-ad-logo{width:180px;height:auto}
+.agentic-ad-robots{width:100%;max-width:380px;height:auto}
+@media (max-width:991.98px){.agentic-ad{flex-direction:column}.agentic-ad-text{padding:1.75rem 1.5rem}.agentic-ad-text h3{font-size:1.75rem}.agentic-ad-pictures{padding:1.5rem;gap:1.25rem}.agentic-ad-logo{width:160px}}

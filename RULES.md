@@ -36,6 +36,7 @@ Read this before you change the site. This repository is public, so nothing in i
 ## Pictures and scripts
 
 - Use real photos from `/img` only, on every page, and check they look good on a full desktop. No stock photos, and no picture may claim to show a client.
+- The one exception is the All Agentic advert on the home page, which uses the All Agentic logo and robot drawings (John, 26 December 2026).
 - No pictures that show named people, colleagues or clients.
 - Keep the cookie bar script pinned at `cookie-bar@1.10.3`.
 
