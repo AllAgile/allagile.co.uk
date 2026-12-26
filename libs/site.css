@@ -275,10 +275,13 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
   .navbar-toggler { min-width: 44px; min-height: 44px; }
 }
 
+/* Workshops section on the home page */
+.section-alt .pic-card{background:#fff}
+.workshop-meta{margin-bottom:.5rem;color:var(--accent);font-weight:600}
+
 /* All Agentic advert on the home page */
-.agentic-ad{position:relative;display:flex;margin-top:2.5rem;background:#1f3fd6;color:#fff;border-radius:.75rem;overflow:hidden}
+.agentic-ad{position:relative;display:flex;background:#1f3fd6;color:#fff;border-radius:.75rem;overflow:hidden}
 .agentic-ad-text{flex:1 1 56%;min-width:0;padding:2.5rem;display:flex;flex-direction:column;justify-content:center}
-.agentic-ad-kicker{margin-bottom:.5rem;font-weight:600}
 .agentic-ad-text h3{color:#fff;font-size:2.5rem;font-weight:700;line-height:1.15;margin-bottom:1.5rem}
 .agentic-ad .agentic-ad-button{background:#3ddc2b;color:#14151c;font-weight:700;font-size:1.125rem;padding:.8rem 1.6rem;border:2px solid #14151c;border-radius:.4rem}
 .agentic-ad .agentic-ad-button:hover,.agentic-ad .agentic-ad-button:focus{background:#fff;color:#14151c}
