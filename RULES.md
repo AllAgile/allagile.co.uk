@@ -46,7 +46,7 @@ Read this before you change the site. This repository is public, so nothing in i
 
 ## Definition of Done
 
-- One card, one branch and one pull request. Only John merges.
+- One card, one branch and one pull request. Only John merges, apart from small fixes the Product Owner approved, which the Product Owner may merge after testing them. Developers merge only when John names the pull request and says merge.
 - Check the change at 1920, 1440, 1280 and 390 pixels wide: no sideways scroll and one h1 per page.
 - Analytics must still load only after a visitor allows cookies.
 - Check the live page after the merge.
