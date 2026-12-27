@@ -63,3 +63,4 @@ Each line is a fault that reached the live site before. Check every line against
 - Every change must be visible to a visitor where the card says. Check the page it should appear on.
 - RULES.md and README.md are never published. Keep them in `exclude` in `_config.yml`. (Added 20 Dec 2026.)
 - A traced or redrawn logo has every mark of the original: count the separate marks, including the dots on the letters. (Added 26 Dec 2026.)
+- Links to a part of a page land clear of the menu: the heading they point to is in full view below it. (Added 27 Dec 2026.)

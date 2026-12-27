@@ -9,6 +9,8 @@
   --soft: #f4f6f9;
 }
 
+/* Links to a part of a page land clear of the fixed menu. */
+html { scroll-padding-top: 7rem; }
 body { padding-top: 90px; color: var(--ink); font-size: 1.0625rem; line-height: 1.65; }
 h1, h2, h3, h4, h5 { color: var(--navy); line-height: 1.25; }
 
