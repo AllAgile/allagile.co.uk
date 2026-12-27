@@ -245,6 +245,15 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
 .flow-steps > li > span + span { margin-top: .4rem; }
 /* Cookie bar: the sentence itself is set in libs/site.js */
 #cookie-bar p a#cookie-bar-prompt-button { display: none !important; }
+/* Tablet widths: one row, so the two buttons sit at the same height */
+@media (min-width: 576px) and (max-width: 991px) {
+  #cookie-bar { display: flex !important; align-items: center; gap: .5rem; text-align: left !important; }
+  #cookie-bar[style*="display: none"], #cookie-bar[style*="display:none"] { display: none !important; }
+  #cookie-bar p { flex: 1 1 auto; order: 1; }
+  #cookie-bar a#cookie-bar-button { order: 2; }
+  #cookie-bar a#cookie-bar-button-no { order: 3; }
+  #cookie-bar a#cookie-bar-button, #cookie-bar a#cookie-bar-button-no { flex: 0 0 auto; float: none !important; margin: .25rem 0 !important; }
+}
 @media (max-width: 575px) {
   #cookie-bar { display: flex !important; align-items: center; gap: .35rem; padding: .35rem .5rem !important; text-align: left !important; }
   #cookie-bar[style*="display: none"], #cookie-bar[style*="display:none"] { display: none !important; }
