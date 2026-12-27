@@ -89,7 +89,7 @@ main a:not(.btn):not(.offer-card):hover { color: #004085; }
 .site-footer a, .site-footer .link-button { color: var(--navy); }
 .site-footer a:hover, .site-footer .link-button:hover { color: var(--accent); }
 .footer-logo { display: inline-block; margin-bottom: 1rem; }
-.footer-logo img { width: 190px; height: auto; }
+.footer-logo img { width: 190px; height: auto; aspect-ratio: 480 / 318; }
 .footer-heading { font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; color: var(--navy); margin-bottom: .75rem; }
 .site-footer li { margin-bottom: .35rem; }
 .link-button { background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; font: inherit; }
