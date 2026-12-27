@@ -34,6 +34,13 @@
     cards.forEach(function (c) {
       c.hidden = topic !== 'all' && c.getAttribute('data-topic') !== topic;
     });
+    /* A heading with no post showing under it is hidden too. */
+    document.querySelectorAll('.post-list').forEach(function (list) {
+      var heading = list.previousElementSibling;
+      if (heading && /^H[2-6]$/.test(heading.tagName)) {
+        heading.hidden = !list.querySelector('.post-card:not([hidden])');
+      }
+    });
   });
 })();
 

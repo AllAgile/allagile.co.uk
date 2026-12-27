@@ -208,7 +208,7 @@ main a.stat-link:not(.btn), main a.stat-link:not(.btn):hover { text-decoration: 
 .svc-row:last-child { border-bottom: 0; padding-bottom: 0; }
 .svc-pic { display: block; width: 100%; height: 300px; object-fit: cover; border-radius: .5rem; }
 .svc-panel { background: #1f2f4d; color: #fff; border-radius: .5rem; padding: 2rem; min-height: 300px; display: flex; flex-direction: column; justify-content: center; }
-.svc-panel h3 { color: #fff; margin-bottom: 1rem; }
+.svc-panel h2 { color: #fff; margin-bottom: 1rem; }
 .svc-panel ol { padding-left: 1.25rem; }
 .svc-panel li { padding: .2rem 0; font-weight: 600; }
 .facts-head { color: var(--navy); text-transform: uppercase; letter-spacing: .06em; }
