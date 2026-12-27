@@ -54,8 +54,29 @@
     if (yes) yes.textContent = 'Allow';
     if (no) no.textContent = 'Disallow';
   }
-  reword();
+  /* The script's buttons are links with no address, so the Tab key skips them.
+     Make them real buttons for the keyboard: Enter or Space runs the button's own click. */
+  function keyable(id) {
+    var b = document.getElementById(id);
+    if (!b || b.getAttribute('data-keyable')) return;
+    b.setAttribute('data-keyable', '1');
+    b.setAttribute('role', 'button');
+    b.setAttribute('tabindex', '0');
+    b.addEventListener('keydown', function (e) {
+      var k = e.key;
+      if (k === 'Enter' || k === ' ' || k === 'Spacebar') {
+        e.preventDefault();
+        b.click();
+      }
+    });
+  }
+  function setup() {
+    reword();
+    keyable('cookie-bar-button');
+    keyable('cookie-bar-button-no');
+  }
+  setup();
   if (window.MutationObserver) {
-    new MutationObserver(reword).observe(document.documentElement, { childList: true, subtree: true });
+    new MutationObserver(setup).observe(document.documentElement, { childList: true, subtree: true });
   }
 })();
