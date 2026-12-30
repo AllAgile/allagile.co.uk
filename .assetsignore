@@ -1,0 +1,9 @@
+# Files Cloudflare must not publish. Keep this in step with "exclude" in _config.yml.
+.*
+_*
+RULES.md
+README.md
+LICENSE
+CNAME
+wrangler.jsonc
+node_modules
