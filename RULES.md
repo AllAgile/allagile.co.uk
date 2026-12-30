@@ -62,6 +62,7 @@ Each line is a fault that reached the live site before. Check every line against
 - No day rate and no reply-time promise anywhere.
 - Every change must be visible to a visitor where the card says. Check the page it should appear on.
 - RULES.md and README.md are never published. Keep them in `exclude` in `_config.yml`. (Added 20 Dec 2026.)
+- The same holds on Cloudflare: every file in `exclude` in `_config.yml` is also in `.assetsignore`, and a new file that is not a page goes in both. (Added 30 Dec 2026.)
 - A traced or redrawn logo has every mark of the original: count the separate marks, including the dots on the letters. (Added 26 Dec 2026.)
 - Links to a part of a page land clear of the menu: the heading they point to is in full view below it. (Added 27 Dec 2026.)
 - The cookie bar works by keyboard: Tab reaches "Allow" and "Disallow", the focus outline shows, and Enter or Space makes the choice. (Added 27 Dec 2026.)
