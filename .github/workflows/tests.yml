@@ -1,0 +1,18 @@
+# The site's test, on every pull request. It reads the files and nothing else: no keys, no secrets.
+name: Site tests
+on: pull_request
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    name: Links and pictures
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 .github/tests/check_links.py
